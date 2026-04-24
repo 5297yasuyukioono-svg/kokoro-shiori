@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="こころのしおり">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbeafe" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#bg)" />
+  <path d="M76 64h72c20 0 36 16 36 36v92H112c-20 0-36-16-36-36V64Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M84 72h68c13 0 24 11 24 24v88h-60c-17 0-32-15-32-32V72Z" fill="#eff6ff"/>
+  <path d="M122 90c12-15 38-9 38 12 0 24-38 42-38 42s-38-18-38-42c0-21 26-27 38-12Z" fill="#2563eb"/>
+  <rect x="96" y="162" width="68" height="10" rx="5" fill="#93c5fd"/>
+  <rect x="96" y="180" width="52" height="10" rx="5" fill="#bfdbfe"/>
+</svg>
